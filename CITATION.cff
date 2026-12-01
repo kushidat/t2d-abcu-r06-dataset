@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using these metadata."
+title: "T2D Mouse Strain Candidate Discovery and ABCU Biological Evidence Assessment — R06 (568 strains)"
+type: dataset
+authors:
+  - family-names: Kushida
+    given-names: Tatsuya
+    affiliation: "RIKEN BioResource Research Center"
+version: "R06"
+license: CC-BY-4.0
